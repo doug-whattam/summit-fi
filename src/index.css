@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --fi-green: #10b981;
+  --fi-blue: #3b82f6;
+  --fi-purple: #8b5cf6;
+  --fi-orange: #f59e0b;
+  --fi-slate: #1e293b;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
